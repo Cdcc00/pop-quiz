@@ -2,6 +2,9 @@
 
 Hope you're ready for a JavaScript pop quiz! There's a catch: you have to build it!
 
+## Answer
+BAB
+
 ## Instructions
 
 1.  Create and connect an `index.js` file to `index.html`.
